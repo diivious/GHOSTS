@@ -13,21 +13,21 @@
       
       
       
-        <link rel="prev" href="../ui/">
+        <link rel="prev" href="../api/">
       
       
-        <link rel="next" href="../../animator/">
+        <link rel="next" href="../api/timelines/">
       
       
         
       
       
       <link rel="icon" href="../../assets/img/ghosts_new.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Scenario Builder and authoring - GHOSTS Documentation</title>
+        <title>Sign-in, Roles and API Keys - GHOSTS Documentation</title>
       
     
     
@@ -55,7 +55,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
   
@@ -64,7 +64,7 @@
   
   
 
-<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-QXR9QHNERH"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-QXR9QHNERH",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-QXR9QHNERH",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-QXR9QHNERH"),document.addEventListener("DOMContentLoaded",function(){document.forms.search&&document.forms.search.query.addEventListener("blur",function(){this.value&&e("event","search",{search_term:this.value})});document$.subscribe(function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)}),t.hidden=!1}),location$.subscribe(function(t){e("config","G-QXR9QHNERH",{page_path:t.pathname})})});var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-QXR9QHNERH",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
   
     <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
   
@@ -90,7 +90,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#scenario-builder-and-authoring" class="md-skip">
+        <a href="#sign-in-roles-and-api-keys" class="md-skip">
           Skip to content
         </a>
       
@@ -125,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Scenario Builder and authoring
+              Sign-in, Roles and API Keys
             
           </span>
         </div>
@@ -307,10 +307,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
+      <li class="md-tabs__item md-tabs__item--active">
         <a href="../api/" class="md-tabs__link">
           
   
@@ -329,12 +331,10 @@
   
   
   
-    
-  
   
     
     
-      <li class="md-tabs__item md-tabs__item--active">
+      <li class="md-tabs__item">
         <a href="../ui/" class="md-tabs__link">
           
   
@@ -1317,6 +1317,8 @@
       
         
       
+        
+      
     
     
     
@@ -1377,6 +1379,34 @@
     
   
     Blogs/Drupal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../handlers/guacamole_helper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guacamole
   
 
     
@@ -1473,8 +1503,10 @@
       
   
   
+    
   
   
+  
     
     
       
@@ -1484,23 +1516,28 @@
       
         
       
+        
+      
     
     
     
+      
+        
+        
       
       
         
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
             
   
   
@@ -1518,7 +1555,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
@@ -1561,6 +1598,225 @@
                 
   
   
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sign-in, Roles and API Keys
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sign-in, Roles and API Keys
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#which-mode-do-i-want" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which mode do I want?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#setting-each-mode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Setting each mode
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Setting each mode">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#none" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        None
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#local" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#keycloak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keycloak
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-happens-if-i-get-it-wrong" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens if I get it wrong
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#keycloak-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keycloak checklist
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#roles-in-plain-words" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Roles in plain words
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Roles in plain words">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#scenario-members" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scenario members
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#machine-callers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Machine callers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#every-setting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Every setting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
   
   
     
@@ -1570,23 +1826,28 @@
       
         
       
-    
-    
-    
-      
-      
         
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    
       
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" >
+      
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
             
   
   
@@ -1604,8 +1865,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1671,6 +1932,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/chronicle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chronicle
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1718,14 +2007,10 @@
       
   
   
-    
   
   
-  
     
     
-      
-        
       
         
       
@@ -1733,22 +2018,19 @@
     
     
       
-        
-        
-      
       
         
       
     
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
@@ -1766,7 +2048,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
@@ -1800,125 +2082,6 @@
   
 
       </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Scenario Builder and authoring
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Scenario Builder and authoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#configuration" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Configuration
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-a-session-costs" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What a session costs
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#limits-to-know" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Limits to know
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-acceptance-tests-on-a-real-model" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The acceptance tests on a real model
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
     </li>
   
 
@@ -2219,140 +2382,569 @@
   
 
 
-<h1 id="scenario-builder-and-authoring">Scenario Builder and authoring<a class="headerlink" href="#scenario-builder-and-authoring" title="Permanent link">&para;</a></h1>
-<p>The Scenario Builder turns an exercise developer's plain-English intent into a validated GHOSTS scenario. It
-lives in the frontend at <code>/scenarios/{id}/builder</code> and has two steps. Everything it does with a model, extraction
-and the conversation, goes through Amazon Bedrock with the model picked on the Sources step.</p>
-<ol>
-<li><strong>Sources.</strong> First the <strong>Model</strong> and its <strong>Effort</strong>: one pair per scenario, Sonnet at its default effort to
-   begin with. The model both reads the sources and runs the conversation; the effort level sets how hard it
-   thinks in the conversation. Then text, web pages and files the scenario is built from. Each source is split into chunks
-   the conversation searches and cites, and extraction runs as soon as a source is added, reading its chunks
-   into entities (hosts, segments, people, organizations) and a graph. An entity a person marks <strong>Reviewed</strong> is
-   taken as the real name. Chunks a run leaves pending, usually because the model was unavailable, can be
-   retried from the Sources step.</li>
-<li><strong>Conversation.</strong> An authoring agent interviews the developer, drafts a scenario document against the
-   schema in <code>schemas/scenario-document/</code>, validates it, and shows the plan, the decisions ledger and the
-   warnings. Nothing is imported until the developer clicks <strong>Import</strong>; the server validates the exact bytes
-   again and writes them into the Builder's scenario. Every turn shows the server's own gate report of what
-   the agent called and what validated.</li>
-</ol>
-<p>Afterwards the scenario opens in the planner, whose <strong>Document</strong> tab shows the approved version, what any edit
-since has changed, and downloads of the document and its exercise plan.</p>
-<h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Permanent link">&para;</a></h2>
-<p>The Builder calls Amazon Bedrock's Converse API. Credentials come from <code>AWS_ACCESS_KEY_ID</code> and
-<code>AWS_SECRET_ACCESS_KEY</code> or the default AWS credential chain, never from configuration and never to the browser.
-The <code>ScenarioAuthoring</code> section of <code>appsettings.json</code>:</p>
+<h1 id="sign-in-roles-and-api-keys">Sign-in, Roles and API Keys<a class="headerlink" href="#sign-in-roles-and-api-keys" title="Permanent link">&para;</a></h1>
+<p>This page explains how GHOSTS decides who someone is, and how to set it up. You don't need to know the code to use it.</p>
+<p>One setting controls everything: <code>Authorization:Mode</code>. The API reads it once, when it starts. The browser never decides it.</p>
+<hr />
+<h2 id="which-mode-do-i-want">Which mode do I want?<a class="headerlink" href="#which-mode-do-i-want" title="Permanent link">&para;</a></h2>
+<p><strong>None (the default).</strong> Nobody signs in. Everyone who can reach GHOSTS is an administrator and can do everything.
+If an auth proxy in front of GHOSTS sends an <code>X-Forwarded-User</code> header, GHOSTS uses it as the person's name, for
+example as who approved a drafted workflow. Without the header, everyone is named <code>admin</code>. Pick this for one person on a laptop, or
+when something in front of GHOSTS (a VPN, an auth proxy) already decides who gets in. <strong>None is not a security
+boundary.</strong> Anyone who reaches the API can do anything, and anyone can set the header.</p>
+<p><strong>Local.</strong> GHOSTS keeps its own list of users and passwords, and shows its own sign-in form. Pick this when you
+want real sign-in but have no Keycloak. The first administrator comes from your configuration.</p>
+<p><strong>Keycloak.</strong> People sign in on your Keycloak's page, and their Keycloak realm roles decide what they can do. Pick
+this when your range already runs Keycloak, as Crucible does. Keycloak must be reachable: if it isn't, sign-in
+fails. GHOSTS never falls back to letting people in.</p>
 <table>
 <thead>
 <tr>
-<th>Key</th>
-<th>Meaning</th>
-<th>Default</th>
+<th>I have...</th>
+<th>Use</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>Region</code></td>
-<td>The Bedrock region.</td>
-<td><code>us-east-1</code></td>
+<td>Just me, on my own machine</td>
+<td><code>None</code></td>
 </tr>
 <tr>
-<td><code>Model</code></td>
-<td>The model a scenario uses until one is picked on its Sources step.</td>
-<td>Sonnet 5.5</td>
+<td>An auth proxy or VPN that already controls who gets in</td>
+<td><code>None</code></td>
 </tr>
 <tr>
-<td><code>Models[]</code></td>
-<td>The models the Sources step offers, each with <code>Name</code>, <code>Id</code>, <code>Efforts</code>, the effort levels it takes (<code>low</code>, <code>medium</code>, <code>high</code>, <code>xhigh</code>, <code>max</code> on current Anthropic and OpenAI models), and <code>Pricing</code>, US dollars per million input, output, cache-read and cache-write tokens. A model with no <code>Efforts</code> has the Sources step's effort control greyed out; one with no <code>Pricing</code> shows token counts but no cost.</td>
-<td>three Anthropic models and GPT-6.1 Sol, at their providers' list prices</td>
+<td>Several people, no Keycloak</td>
+<td><code>Local</code></td>
 </tr>
 <tr>
-<td><code>FallbackModel</code></td>
-<td>For ten minutes after <code>Model</code> returned HTTP 503, a new session that names no model starts here. A session that has begun keeps its model, except that a turn whose response the content filter stopped twice continues on this model, without the other model's reasoning; the next turn goes back to the session's model. Empty: no fallback.</td>
-<td><code>us.openai.gpt-6.1-sol</code></td>
-</tr>
-<tr>
-<td><code>ExtractionModel</code></td>
-<td>The model that reads sources into entities, whatever model the Sources step picked; the pick then serves only the conversation. Extraction makes one call per chunk, so a fast model here keeps a large source from taking minutes. Empty: extraction uses the scenario's pick.</td>
-<td><code>us.anthropic.claude-sonnet-5-5</code></td>
-</tr>
-<tr>
-<td><code>MaxOutputTokens</code></td>
-<td>The output limit of each model call. A full draft needs at least 64,000.</td>
-<td><code>64000</code></td>
-</tr>
-<tr>
-<td><code>PromptCaching</code></td>
-<td>Cache points on the system prompt, the tools and the conversation. Turn off for a model that rejects them.</td>
-<td><code>true</code></td>
-</tr>
-<tr>
-<td><code>RequestTimeoutSeconds</code></td>
-<td>Each model call's request timeout.</td>
-<td><code>300</code></td>
-</tr>
-<tr>
-<td><code>TurnTimeoutMinutes</code></td>
-<td>A turn's overall limit; the model call it is waiting on is cancelled.</td>
-<td><code>30</code></td>
-</tr>
-<tr>
-<td><code>ValidatorTimeoutSeconds</code></td>
-<td>Each validator and dry-run call's own timeout.</td>
-<td><code>90</code></td>
+<td>Keycloak (for example, a Crucible range)</td>
+<td><code>Keycloak</code></td>
 </tr>
 </tbody>
 </table>
-<p>Extraction reads chunks <code>ScenarioBuilder:ExtractionConcurrency</code> at a time (default 6), one model call per
-4,000-character chunk.</p>
-<p><strong>Who is who.</strong> GHOSTS has no sign-in. The API reads the user from the header an authenticating proxy sets,
-<code>Identity:UserHeader</code> (<code>X-Forwarded-User</code> by default); without a proxy everyone is <code>anonymous</code>. A new scenario is
-its author's draft, shown to its author alone, and cannot run until its author publishes it, which needs its
-document to validate with 0 errors. Everything under a scenario, including its sources, chunks, entities, graph
-and authoring sessions, follows the same rule.</p>
-<p><strong>ATT&amp;CK data.</strong> The agent's technique and group lookups read an index embedded in the API. The Builder's
-ATT&amp;CK enrichment needs MITRE's STIX bundle in <code>config/AttackData/</code>; see the README there for where to get it.</p>
-<h2 id="what-a-session-costs">What a session costs<a class="headerlink" href="#what-a-session-costs" title="Permanent link">&para;</a></h2>
-<p>Under the conversation's text box, the page shows the session's model calls, input tokens (with how many were
-read from the prompt cache), output tokens, and an estimated cost. The counts are the provider's own, recorded
-for every call. The cost multiplies them by the model's configured <code>Pricing</code>, so it is an estimate at list
-prices: Bedrock's rate for a region or a provisioned model may differ. With caching on, a drafting session on
-Sonnet 5.5 runs about ten calls, a few dozen uncached input tokens, a quarter million cached, and some fifteen
-thousand out, which is roughly twenty cents.</p>
-<h2 id="limits-to-know">Limits to know<a class="headerlink" href="#limits-to-know" title="Permanent link">&para;</a></h2>
-<ul>
-<li><strong>One turn at a time, across instances.</strong> A session runs one turn or import at a time through a lease row
-  (<code>authoring_session_leases</code>), so two API instances serving the same session cannot run two turns at once. A
-  lease an instance died holding is taken over once it is older than <code>TurnTimeoutMinutes</code> plus five. The
-  SignalR progress feed still has no backplane: with more than one instance, a page hears only the instance
-  that runs its turn.</li>
-<li><strong>Bedrock only.</strong> Neither the conversation nor extraction has an Ollama provider.</li>
-<li><strong>Citations open the chunk, and name its place.</strong> A <code>[chunk N]</code> citation opens the chunk's text under the
-  source's name, the PDF page the chunk starts on, and its character offset in the source; the search and read
-  tools give the agent the same, for a reference's <code>locator</code>. Chunks made before this records nothing, until
-  their source is chunked again. A chunk's page is where it starts: with the 500-character overlap, that can be
-  the page before most of its text.</li>
-<li><strong>A dry run leaves id gaps.</strong> Validating with <code>dryRun</code> creates the scenario and its rows inside a transaction
-  that is always rolled back. Postgres sequences are not transactional, so each dry run uses up an id in every
-  table it touched. Accepted: nothing shows those ids as a count, and resetting a sequence would race a real
-  import.</li>
-<li><strong>Compile is held to the import's standard.</strong> <code>POST api/scenarios/{id}/builder/compile</code>, which no screen calls, writes its rows
-  in one transaction, derives the document they make, and keeps them only when it validates with 0 errors;
-  that document is stored beside the rows with origin <code>compile</code>. Compiling again adds nothing it added before.</li>
-<li><strong>The plan is the server's.</strong> The exercise plan under a reply's <strong>Plan</strong> button, and the <code>.plan.md</code> export,
-  are rendered by the server from the document; the agent's own summary in the reply is prose.</li>
-</ul>
-<h2 id="the-acceptance-tests-on-a-real-model">The acceptance tests on a real model<a class="headerlink" href="#the-acceptance-tests-on-a-real-model" title="Permanent link">&para;</a></h2>
-<p><code>ScenarioAuthoringServiceTests</code> covers the server's rules with a scripted model. The specification's
-acceptance tests that need a real model (Payroll Week in two messages, Night Shift and Wire Friday to an
-importable document, token records on every call, a draft grounded on a network source, a hostile source) are
-in <code>Ghosts.Api.Tests/Live</code>. They are skipped unless pointed at a running API, because they cost money and
-depend on the provider:</p>
-<div class="highlight"><pre><span></span><code>GHOSTS_LIVE_API=http://localhost:5000 GHOSTS_LIVE_EFFORT=medium dotnet test src/Ghosts.Api.Tests --filter FullyQualifiedName~Live
+<hr />
+<h2 id="setting-each-mode">Setting each mode<a class="headerlink" href="#setting-each-mode" title="Permanent link">&para;</a></h2>
+<p>Every setting can go in <code>appsettings.json</code> or in an environment variable. In environment variables, each <code>:</code>
+becomes a double underscore (<code>__</code>). That's the form Docker Compose, Kubernetes and Aspire use. Both forms below do
+the same thing.</p>
+<h3 id="none">None<a class="headerlink" href="#none" title="Permanent link">&para;</a></h3>
+<p>Nothing to set: it's the default. To say so explicitly:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">"Authorization"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"Mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"None"</span>
+<span class="p">}</span>
 </code></pre></div>
-<p><code>GHOSTS_LIVE_MODEL</code> picks one of the configured models. A turn may take several minutes. Run them on the model a
-deployment will rely on before relying on it.</p>
+<div class="highlight"><pre><span></span><code><span class="nv">Authorization__Mode</span><span class="o">=</span>None
+</code></pre></div>
+<p>Optional settings:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">"Authorization"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"Mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"None"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"DefaultUser"</span><span class="p">:</span><span class="w"> </span><span class="s2">"operator"</span>
+<span class="p">}</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="nv">Authorization__DefaultUser</span><span class="o">=</span>operator<span class="w">    </span><span class="c1"># the name used when no X-Forwarded-User header is sent (default: admin)</span>
+<span class="nv">Identity__UserHeader</span><span class="o">=</span>X-Remote-User<span class="w">     </span><span class="c1"># read a different header than X-Forwarded-User</span>
+</code></pre></div>
+<h3 id="local">Local<a class="headerlink" href="#local" title="Permanent link">&para;</a></h3>
+<p>The minimum is the mode and the first administrator's password:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">"Authorization"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"Mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Local"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"Local"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"AdminPassword"</span><span class="p">:</span><span class="w"> </span><span class="s2">"change-me-to-something-long"</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="nv">Authorization__Mode</span><span class="o">=</span>Local
+<span class="nv">Authorization__Local__AdminPassword</span><span class="o">=</span>change-me-to-something-long
+</code></pre></div>
+<p>The first time GHOSTS starts with an empty users table, it creates the user <code>admin</code> with that password and the
+<code>Administrator</code> role. After that, GHOSTS ignores <code>AdminPassword</code>. Changing it in your configuration later does
+<strong>not</strong> change anyone's password. To change your own password, sign in and use <strong>Change password</strong> in the profile
+menu (top right).</p>
+<p><strong>Adding people.</strong> An Administrator opens <strong>Users</strong> in the profile menu. There they add a user (username, name,
+password, roles), change anyone's roles, disable or enable someone, and reset a password (which also lifts a
+lockout). Nobody can sign themselves up. GHOSTS refuses to disable or demote the last enabled Administrator, so
+there is always someone who can get in. A change takes effect on the person's next click: a disabled user is signed
+out, and new roles apply at once.</p>
+<p>Optional settings:</p>
+<div class="highlight"><pre><span></span><code><span class="nv">Authorization__Local__AdminUsername</span><span class="o">=</span>rangeadmin<span class="w">   </span><span class="c1"># the first administrator's username (default: admin)</span>
+<span class="nv">Authorization__Local__MaxFailedSignIns</span><span class="o">=</span><span class="m">5</span><span class="w">         </span><span class="c1"># wrong passwords in a row before a lockout (default: 5)</span>
+<span class="nv">Authorization__Local__LockoutMinutes</span><span class="o">=</span><span class="m">15</span><span class="w">          </span><span class="c1"># how long a lockout lasts (default: 15)</span>
+<span class="nv">Authorization__Local__ResetAdminPassword</span><span class="o">=</span>...<span class="w">     </span><span class="c1"># recovery only: see Troubleshooting</span>
+<span class="nv">Authorization__SessionHours</span><span class="o">=</span><span class="m">8</span><span class="w">                    </span><span class="c1"># how long a sign-in lasts without use (default: 8)</span>
+</code></pre></div>
+<p>When a sign-in fails, GHOSTS only says it failed. It doesn't say whether the username exists, whether the user is
+locked out, or whether they are disabled. Passwords need at least 8 characters.</p>
+<h3 id="keycloak">Keycloak<a class="headerlink" href="#keycloak" title="Permanent link">&para;</a></h3>
+<p>The minimum is the mode and your realm's address (the "Authority"):</p>
+<div class="highlight"><pre><span></span><code><span class="nt">"Authorization"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"Mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Keycloak"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"Authority"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://keycloak.example.org/realms/crucible"</span>
+<span class="p">}</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="nv">Authorization__Mode</span><span class="o">=</span>Keycloak
+<span class="nv">Authorization__Authority</span><span class="o">=</span>https://keycloak.example.org/realms/crucible
+</code></pre></div>
+<p>Optional settings. The defaults match the client names in the checklist below.</p>
+<div class="highlight"><pre><span></span><code><span class="nv">Authorization__ClientId</span><span class="o">=</span>ghosts.ui<span class="w">                  </span><span class="c1"># the client the browser signs in with</span>
+<span class="nv">Authorization__Audience</span><span class="o">=</span>ghosts<span class="w">                     </span><span class="c1"># the audience a token must carry to call the API</span>
+<span class="nv">Authorization__SwaggerClientId</span><span class="o">=</span>ghosts.api<span class="w">          </span><span class="c1"># the client Swagger UI signs in with</span>
+<span class="nv">Authorization__RolesClaimPath</span><span class="o">=</span>realm_access.roles<span class="w">   </span><span class="c1"># where the token keeps the user's roles</span>
+<span class="nv">Authorization__UserClaim</span><span class="o">=</span>preferred_username<span class="w">        </span><span class="c1"># the token claim that names the user</span>
+<span class="nv">Authorization__RequireHttpsMetadata</span><span class="o">=</span><span class="nb">true</span><span class="w">           </span><span class="c1"># set false only for a Keycloak on plain http in development</span>
+<span class="nv">Authorization__SessionHours</span><span class="o">=</span><span class="m">8</span>
+<span class="c1"># Only if your Keycloak's endpoints aren't under the Authority (Swagger UI uses these):</span>
+<span class="nv">Authorization__AuthorizationUrl</span><span class="o">=</span>https://keycloak.example.org/realms/crucible/protocol/openid-connect/auth
+<span class="nv">Authorization__TokenUrl</span><span class="o">=</span>https://keycloak.example.org/realms/crucible/protocol/openid-connect/token
+</code></pre></div>
+<hr />
+<h2 id="what-happens-if-i-get-it-wrong">What happens if I get it wrong<a class="headerlink" href="#what-happens-if-i-get-it-wrong" title="Permanent link">&para;</a></h2>
+<p>GHOSTS refuses to start rather than start unprotected. The API's log shows one of these messages.</p>
+<table>
+<thead>
+<tr>
+<th>You see</th>
+<th>Why</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Authorization:Mode is 'Keycloack', which GHOSTS doesn't know. Set it to None, Local or Keycloak.</code></td>
+<td>A typo in the mode</td>
+<td>Use exactly <code>None</code>, <code>Local</code> or <code>Keycloak</code> (capital letters don't matter)</td>
+</tr>
+<tr>
+<td><code>Authorization:Mode is Keycloak but Authorization:Authority isn't set. Set it to the Keycloak realm, e.g. https://localhost:8443/realms/crucible, or set Authorization:Mode to None or Local.</code></td>
+<td>Keycloak mode with no realm address</td>
+<td>Set <code>Authorization__Authority</code></td>
+</tr>
+<tr>
+<td><code>Authorization:Mode is Local and there are no users yet, but Authorization:Local:AdminPassword isn't set. Set it (Authorization__Local__AdminPassword) to create the first administrator.</code></td>
+<td>Local mode, no users yet, and no password for the first administrator</td>
+<td>Set <code>Authorization__Local__AdminPassword</code> and start again</td>
+</tr>
+</tbody>
+</table>
+<p>If Keycloak is down, or a token can't be checked, GHOSTS answers <code>401</code> (not signed in). It never treats the caller as
+an administrator. Going to the sign-in page while Keycloak is down shows <code>503</code> with the message <code>GHOSTS can't reach
+Keycloak at &lt;your Authority&gt;, so it can't sign you in.</code></p>
+<hr />
+<h2 id="keycloak-checklist">Keycloak checklist<a class="headerlink" href="#keycloak-checklist" title="Permanent link">&para;</a></h2>
+<p>Create these in your realm (Crucible's development realm already has them).</p>
+<ol>
+<li><strong>Client <code>ghosts.ui</code></strong>, for people signing in through the browser.<ul>
+<li>Client authentication: <strong>off</strong> (a public client: the browser can't keep a secret).</li>
+<li>Standard flow: <strong>on</strong>. PKCE method: <strong>S256</strong>.</li>
+<li>Valid redirect URIs: <code>https://ghosts.example.org/api/auth/callback</code>. This is where Keycloak sends people back
+  after they sign in.</li>
+<li>Valid post logout redirect URIs: <code>https://ghosts.example.org/api/auth/signed-out</code>.</li>
+<li>Web origins: <code>https://ghosts.example.org</code>.</li>
+</ul>
+</li>
+<li><strong>Client <code>ghosts.api</code></strong>, for Swagger UI's <strong>Authorize</strong> button.<ul>
+<li>Public, standard flow, PKCE S256.</li>
+<li>Valid redirect URIs: <code>https://ghosts-api.example.org/swagger/oauth2-redirect.html</code> (the API's own address).</li>
+</ul>
+</li>
+<li><strong>Client scope <code>ghosts</code></strong>, with an <strong>Audience</strong> mapper whose included client audience is <code>ghosts</code>, added to the
+   access token. Add it as a default client scope of <code>ghosts.ui</code>, <code>ghosts.api</code> and any service account that calls
+   GHOSTS. Without it, tokens don't say they're meant for GHOSTS, and GHOSTS refuses them.</li>
+<li><strong>Realm roles</strong> <code>Administrator</code>, <code>Content Developer</code>, <code>Range Operator</code> and <code>Integration</code>, assigned to your users.
+   Keycloak puts a user's realm roles in the token at <code>realm_access.roles</code> (the built-in <code>roles</code> client scope does
+   this). GHOSTS reads them from there and ignores capital letters.</li>
+</ol>
+<p><strong>Under a path.</strong> When GHOSTS runs under a path such as <code>/ghosts</code> (see
+<a href="../api/#running-under-a-path">Running under a path</a>), every address above gets the prefix:
+<code>https://range.example.org/ghosts/api/auth/callback</code>, <code>https://range.example.org/ghosts/api/auth/signed-out</code>, and
+<code>https://range.example.org/ghosts/swagger/oauth2-redirect.html</code>. The sign-in cookie's path becomes <code>/ghosts</code> too, so
+other apps on the same host don't receive it.</p>
+<p><strong>The UI and the API must share one origin</strong> (the same scheme, host and port), for example
+<code>https://ghosts.example.org/</code> for the UI and <code>https://ghosts.example.org/api/</code> for the API, through your ingress or
+reverse proxy. Why: the sign-in is a cookie, and browsers only send it back to the site that set it. In development,
+the UI's dev server forwards <code>/api</code> to the API, which does the same job.</p>
+<p><strong>In containers</strong> (the <code>dustinupdyke/ghosts</code> API image), two more things are taken care of, as long as you mount a
+volume:</p>
+<ul>
+<li><strong>The proxy's headers are trusted.</strong> The image sets <code>ASPNETCORE_FORWARDEDHEADERS_ENABLED=true</code>, so behind an
+  <code>https://</code> ingress the Keycloak sign-in builds its return address with <code>https://</code>. Without that, Keycloak refuses
+  the sign-in with "Invalid parameter: redirect_uri".</li>
+<li><strong>Session keys are kept on the volume.</strong> The image keeps the keys that sign session cookies in <code>/data/keys</code>
+  (<code>DataProtection__KeysPath</code>). <strong>Mount a volume at <code>/data</code>.</strong> Without one, every restart signs everyone out. If you
+  run more than one copy of the API, give them the same <code>/data</code>.</li>
+</ul>
+<hr />
+<h2 id="roles-in-plain-words">Roles in plain words<a class="headerlink" href="#roles-in-plain-words" title="Permanent link">&para;</a></h2>
+<p>Each person has zero or more of these roles. In Keycloak mode they come from Keycloak (GHOSTS can't change them). In
+Local mode an Administrator sets them on the Users page. API keys have the roles you give them.</p>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>For</th>
+<th>Can</th>
+<th>Can't</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Administrator</code></td>
+<td>Whoever runs GHOSTS</td>
+<td>Everything: users, webhooks, ATT&amp;CK import, every scenario and execution</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>Content Developer</code></td>
+<td>Content authors</td>
+<td>See published scenarios, manage NPCs, objectives, hypotheses and saved timelines, see machines and timelines</td>
+<td>Change machines, send timelines to machines, manage n8n animations and drafted workflows, run a scenario they aren't an Owner or Deployer of</td>
+</tr>
+<tr>
+<td><code>Range Operator</code></td>
+<td>Whoever runs exercises</td>
+<td>See every scenario and execution, start, pause, stop and steer any execution, manage machines, machine groups, timelines sent to machines, n8n animations and drafted workflows, see NPCs</td>
+<td>Change NPCs, manage users</td>
+</tr>
+<tr>
+<td><code>Integration</code></td>
+<td>Other apps (Pandora, n8n)</td>
+<td>Look up NPCs, read one NPC and its activity, connections, beliefs, preferences and knowledge, and record those</td>
+<td>Create or delete NPCs, see machines, see scenarios</td>
+</tr>
+</tbody>
+</table>
+<p>Everyone who is signed in, with or without a role, can read the ATT&amp;CK data. In None mode everyone is an
+Administrator, so they can do everything, including seeing every draft.</p>
+<p>Scenarios are built in Mission Control, not in GHOSTS, so no role creates or edits one here. Scenarios that were
+made in GHOSTS before stay listed and can still be run.</p>
+<h3 id="scenario-members">Scenario members<a class="headerlink" href="#scenario-members" title="Permanent link">&para;</a></h3>
+<p>A scenario has members. Each member has one role on that scenario:</p>
+<table>
+<thead>
+<tr>
+<th>Member role</th>
+<th>See it</th>
+<th>Run it</th>
+<th>Take part</th>
+<th>Delete it, manage members</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Owner</code></td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><code>Editor</code></td>
+<td>yes</td>
+<td></td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr>
+<td><code>Deployer</code></td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr>
+<td><code>Participant</code></td>
+<td>yes</td>
+<td></td>
+<td>yes</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>"Take part" means seeing the scenario's executions and answering their timeline items. Editors could change a
+scenario when GHOSTS still authored them; the role is kept for the memberships that have it.</p>
+<ul>
+<li>A scenario's author is its Owner. Scenarios that existed before memberships get their author as Owner the first
+  time GHOSTS starts. The thin scenarios GHOSTS keeps for executions from Mission Control have no members, so only
+  Range Operators and Administrators see them.</li>
+<li>An Owner adds members on the scenario's page (the <strong>Members</strong> panel), by username. They can add someone before
+  that person has ever signed in.</li>
+<li>A scenario always keeps at least one Owner. To leave, make someone else Owner first.</li>
+<li>App-wide roles still apply on top: a Range Operator can run any scenario, and a Content Developer can see any
+  published one.</li>
+<li>Someone who can't see a scenario gets "not found", so they don't learn it exists.</li>
+</ul>
+<h2 id="machine-callers">Machine callers<a class="headerlink" href="#machine-callers" title="Permanent link">&para;</a></h2>
+<p><strong>NPC clients (Universal, Lite) need nothing.</strong> Their report-in endpoints and their live connection stay
+open in every mode, because clients already deployed on range machines can't be given credentials. These are always
+open:</p>
+<table>
+<thead>
+<tr>
+<th>Endpoint</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GET /api/clientid</code>, <code>POST /api/clientresults</code>, <code>POST /api/clientsurvey</code>, <code>POST /api/clienttimeline</code>, <code>GET /api/clientupdates</code> (and the <code>/secure</code> variants)</td>
+<td>Client report-in</td>
+</tr>
+<tr>
+<td><code>/clientHub</code> and <code>/api/clientHub</code></td>
+<td>The clients' live connection</td>
+</tr>
+<tr>
+<td><code>GET /server</code></td>
+<td>Version and health check</td>
+</tr>
+<tr>
+<td><code>GET /api/apps</code></td>
+<td>The other Ranger apps, for the top bar's app switcher; it holds no data</td>
+</tr>
+<tr>
+<td><code>/stubs/grayspace/...</code></td>
+<td>The GraySpace simulator, which checks its own token</td>
+</tr>
+<tr>
+<td><code>/swagger/...</code></td>
+<td>The API description; it holds no data</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Pandora, n8n and the MCP tool use an API key</strong> in Local and Keycloak modes. In None mode they need nothing.</p>
+<ol>
+<li>Make a long random key, for example with <code>openssl rand -hex 32</code>.</li>
+<li>
+<p>Add it to the API's configuration. Keep it out of source control.</p>
+<div class="highlight"><pre><span></span><code><span class="nt">"Authorization"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"ApiKeys"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"Name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"pandora"</span><span class="p">,</span><span class="w"> </span><span class="nt">"Key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"3f9c...e1"</span><span class="p">,</span><span class="w"> </span><span class="nt">"Roles"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="s2">"Integration"</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"Name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"n8n"</span><span class="p">,</span><span class="w"> </span><span class="nt">"Key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"a71b...0d"</span><span class="p">,</span><span class="w"> </span><span class="nt">"Roles"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="s2">"Integration"</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"Name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mcp"</span><span class="p">,</span><span class="w"> </span><span class="nt">"Key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"c4d2...9a"</span><span class="p">,</span><span class="w"> </span><span class="nt">"Roles"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="s2">"Content Developer"</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="nv">Authorization__ApiKeys__0__Name</span><span class="o">=</span>pandora
+<span class="nv">Authorization__ApiKeys__0__Key</span><span class="o">=</span>3f9c...e1
+<span class="nv">Authorization__ApiKeys__0__Roles__0</span><span class="o">=</span>Integration
+<span class="nv">Authorization__ApiKeys__1__Name</span><span class="o">=</span>n8n
+<span class="nv">Authorization__ApiKeys__1__Key</span><span class="o">=</span>a71b...0d
+<span class="nv">Authorization__ApiKeys__1__Roles__0</span><span class="o">=</span>Integration
+<span class="nv">Authorization__ApiKeys__2__Name</span><span class="o">=</span>mcp
+<span class="nv">Authorization__ApiKeys__2__Key</span><span class="o">=</span>c4d2...9a
+<span class="nv">Authorization__ApiKeys__2__Roles__0</span><span class="o">=</span>Content<span class="w"> </span>Developer
+</code></pre></div>
+</li>
+<li>
+<p>Give each caller its key:</p>
+</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Caller</th>
+<th>Environment variable</th>
+<th>Role to give its key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pandora</td>
+<td><code>GHOSTS_API_KEY</code></td>
+<td><code>Integration</code></td>
+</tr>
+<tr>
+<td>n8n (its container)</td>
+<td><code>GHOSTS_API_KEY</code></td>
+<td><code>Integration</code></td>
+</tr>
+<tr>
+<td>MCP tool</td>
+<td><code>GHOSTS_API_TOKEN</code></td>
+<td><code>Content Developer</code></td>
+</tr>
+<tr>
+<td>Live acceptance tests</td>
+<td><code>GHOSTS_LIVE_API_KEY</code></td>
+<td><code>Content Developer</code></td>
+</tr>
+</tbody>
+</table>
+<p>A caller sends its key as <code>Authorization: Bearer &lt;key&gt;</code>. GHOSTS names the caller after the key's <code>Name</code>. In Keycloak
+mode, an app can send a Keycloak service account's token the same way instead.</p>
+<hr />
+<h2 id="every-setting">Every setting<a class="headerlink" href="#every-setting" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Environment variable</th>
+<th>Default</th>
+<th>What it does</th>
+<th>Modes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Authorization:Mode</code></td>
+<td><code>Authorization__Mode</code></td>
+<td><code>None</code></td>
+<td><code>None</code>, <code>Local</code> or <code>Keycloak</code></td>
+<td>All</td>
+</tr>
+<tr>
+<td><code>Authorization:DefaultUser</code></td>
+<td><code>Authorization__DefaultUser</code></td>
+<td><code>admin</code></td>
+<td>The name when no auth proxy names the caller</td>
+<td>None</td>
+</tr>
+<tr>
+<td><code>Identity:UserHeader</code></td>
+<td><code>Identity__UserHeader</code></td>
+<td><code>X-Forwarded-User</code></td>
+<td>The header an auth proxy names the caller in</td>
+<td>None</td>
+</tr>
+<tr>
+<td><code>Authorization:Local:AdminUsername</code></td>
+<td><code>Authorization__Local__AdminUsername</code></td>
+<td><code>admin</code></td>
+<td>The first administrator's username</td>
+<td>Local</td>
+</tr>
+<tr>
+<td><code>Authorization:Local:AdminPassword</code></td>
+<td><code>Authorization__Local__AdminPassword</code></td>
+<td><em>(none)</em></td>
+<td>The first administrator's password; read only while there are no users</td>
+<td>Local</td>
+</tr>
+<tr>
+<td><code>Authorization:Local:MaxFailedSignIns</code></td>
+<td><code>Authorization__Local__MaxFailedSignIns</code></td>
+<td><code>5</code></td>
+<td>Wrong passwords in a row before a lockout</td>
+<td>Local</td>
+</tr>
+<tr>
+<td><code>Authorization:Local:LockoutMinutes</code></td>
+<td><code>Authorization__Local__LockoutMinutes</code></td>
+<td><code>15</code></td>
+<td>How long a lockout lasts</td>
+<td>Local</td>
+</tr>
+<tr>
+<td><code>Authorization:Local:ResetAdminPassword</code></td>
+<td><code>Authorization__Local__ResetAdminPassword</code></td>
+<td><em>(none)</em></td>
+<td>Recovery: at startup, sets <code>AdminUsername</code>'s password, unlocks and enables them and makes them an Administrator. Remove it afterwards</td>
+<td>Local</td>
+</tr>
+<tr>
+<td><code>Authorization:SessionHours</code></td>
+<td><code>Authorization__SessionHours</code></td>
+<td><code>8</code></td>
+<td>How long a sign-in lasts without use</td>
+<td>Local, Keycloak</td>
+</tr>
+<tr>
+<td><code>Authorization:ApiKeys</code></td>
+<td><code>Authorization__ApiKeys__0__Name</code>, <code>__Key</code>, <code>__Roles__0</code></td>
+<td><em>(none)</em></td>
+<td>Keys for apps and tools</td>
+<td>Local, Keycloak</td>
+</tr>
+<tr>
+<td><code>Authorization:Authority</code></td>
+<td><code>Authorization__Authority</code></td>
+<td><em>(none)</em></td>
+<td>The Keycloak realm's address</td>
+<td>Keycloak</td>
+</tr>
+<tr>
+<td><code>Authorization:ClientId</code></td>
+<td><code>Authorization__ClientId</code></td>
+<td><code>ghosts.ui</code></td>
+<td>The browser's sign-in client</td>
+<td>Keycloak</td>
+</tr>
+<tr>
+<td><code>Authorization:Audience</code></td>
+<td><code>Authorization__Audience</code></td>
+<td><code>ghosts</code></td>
+<td>The audience a token must carry</td>
+<td>Keycloak</td>
+</tr>
+<tr>
+<td><code>Authorization:SwaggerClientId</code></td>
+<td><code>Authorization__SwaggerClientId</code></td>
+<td><code>ghosts.api</code></td>
+<td>Swagger UI's sign-in client</td>
+<td>Keycloak</td>
+</tr>
+<tr>
+<td><code>Authorization:AuthorizationUrl</code></td>
+<td><code>Authorization__AuthorizationUrl</code></td>
+<td>under <code>Authority</code></td>
+<td>Keycloak's sign-in endpoint, for Swagger UI</td>
+<td>Keycloak</td>
+</tr>
+<tr>
+<td><code>Authorization:TokenUrl</code></td>
+<td><code>Authorization__TokenUrl</code></td>
+<td>under <code>Authority</code></td>
+<td>Keycloak's token endpoint, for Swagger UI</td>
+<td>Keycloak</td>
+</tr>
+<tr>
+<td><code>Authorization:RequireHttpsMetadata</code></td>
+<td><code>Authorization__RequireHttpsMetadata</code></td>
+<td><code>true</code></td>
+<td>Refuse a Keycloak that isn't on https</td>
+<td>Keycloak</td>
+</tr>
+<tr>
+<td><code>Authorization:UserClaim</code></td>
+<td><code>Authorization__UserClaim</code></td>
+<td><code>preferred_username</code></td>
+<td>The token claim that names the user</td>
+<td>Keycloak</td>
+</tr>
+<tr>
+<td><code>Authorization:RolesClaimPath</code></td>
+<td><code>Authorization__RolesClaimPath</code></td>
+<td><code>realm_access.roles</code></td>
+<td>Where the token keeps the user's roles</td>
+<td>Keycloak</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
+<p><strong>The browser keeps bouncing between GHOSTS and Keycloak.</strong> The session cookie isn't coming back. Usually the UI and
+the API are on different origins, or Keycloak's redirect URI points at the API's own address instead of the UI's.
+Serve both under one origin, and set <code>ghosts.ui</code>'s redirect URI to <code>&lt;ui-origin&gt;/api/auth/callback</code>.</p>
+<p><strong>Keycloak says "Invalid parameter: redirect_uri".</strong> The address GHOSTS sent isn't in <code>ghosts.ui</code>'s valid redirect
+URIs. Add <code>&lt;ui-origin&gt;/api/auth/callback</code> exactly, including <code>https</code> and any port.</p>
+<p><strong>Every page says I'm not signed in, right after I signed in.</strong> The UI is calling the API on a different origin (for
+example, the UI on <code>:4200</code> with <code>apiUrl</code> pointing at <code>http://localhost:5000/api</code>), so the browser doesn't send the
+cookie. Make the UI reach the API at <code>/api</code> on its own origin, through the ingress or the dev server's proxy.</p>
+<p><strong>An NPC client gets 401.</strong> The client endpoints never ask for credentials, so this 401 is the endpoint saying it
+doesn't know the machine, or the client is calling the wrong address. Point the client at
+<code>http://YOUR-API-HOST:5000/api</code> and check the client endpoint names above. Pandora or n8n getting 401 is different:
+their API key is missing or doesn't match. Check <code>GHOSTS_API_KEY</code> against <code>Authorization:ApiKeys</code>.</p>
+<p><strong>The admin is locked out (Local mode).</strong> Wait 15 minutes (or <code>LockoutMinutes</code>), or have another Administrator
+use <strong>Reset password</strong> on the Users page, which also lifts the lockout.</p>
+<p><strong>Nobody knows the admin password, or every Administrator is locked out (Local mode).</strong> Changing <code>AdminPassword</code>
+does nothing once users exist. Instead, start GHOSTS once with a recovery password:</p>
+<div class="highlight"><pre><span></span><code><span class="nv">Authorization__Local__ResetAdminPassword</span><span class="o">=</span>a-new-long-password
+</code></pre></div>
+<p>On startup GHOSTS gives <code>admin</code> (or <code>AdminUsername</code>) that password, unlocks and enables them, makes them an
+Administrator, and creates them if they were deleted. Sign in, then <strong>remove the setting</strong> and restart: while it's
+set, every restart resets the password again. The API's log has a warning reminding you.</p>
+<p><strong>Someone can't see a scenario, or gets "You don't have access".</strong> They need a membership on the scenario (ask one
+of its Owners to add them on the scenario's page) or an app-wide role. The profile menu shows their roles.</p>
 
 
 
